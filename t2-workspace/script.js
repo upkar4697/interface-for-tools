@@ -16,7 +16,7 @@ const tools = [
     description: "A tool for working with images and preparing visual assets.",
     icon: "▧",
     status: "Live",
-    url: "#",
+    url: "ImageWorkspace/index.html",
     cta: "Open Image Workspace"
   },
   {
